@@ -1,0 +1,5 @@
+{
+  "languageId": "go",
+  "file": "go/empty.go",
+  "expectedLines": []
+}

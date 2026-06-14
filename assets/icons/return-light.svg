@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#1f2328" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-label="Return">
+  <path d="M3 8 H12" />
+  <path d="M9 5 L12 8 L9 11" />
+  <text x="3" y="14" font-family="Menlo, Consolas, monospace" font-size="6" font-weight="700" fill="#1f2328" stroke="none">ret</text>
+</svg>

@@ -1,0 +1,5 @@
+{
+  "languageId": "java",
+  "file": "java/Returns.java",
+  "expectedLines": [8, 12, 19, 23, 28, 30]
+}

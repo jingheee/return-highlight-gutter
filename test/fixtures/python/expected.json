@@ -1,0 +1,5 @@
+{
+  "languageId": "python",
+  "file": "python/returns.py",
+  "expectedLines": [8, 12, 17, 19, 25]
+}
